@@ -1,4 +1,4 @@
-<!-- generated 2026-12-04 17:55 UTC -->
+<!-- generated 2026-12-04 20:47 UTC -->
 | Name | Ticker | Last close | Day | MTD | YTD | As of |
 |---|---|---|---|---|---|---|
 | S&P 500 | ^GSPC | 7,405.98 | +0.1% | +0.8% | +8.2% | Dec 03 |
