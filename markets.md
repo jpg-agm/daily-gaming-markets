@@ -1,4 +1,4 @@
-<!-- generated 2026-12-17 15:47 UTC -->
+<!-- generated 2026-12-17 17:54 UTC -->
 | Name | Ticker | Last close | Day | MTD | YTD | As of |
 |---|---|---|---|---|---|---|
 | S&P 500 | ^GSPC | 6,974.08 | +1.2% | -5.0% | +1.9% | Dec 16 |
@@ -12,7 +12,7 @@
 | NetEase (ADR) | NTES | $107.09 | -1.4% | +1.4% | -22.2% | Dec 16 |
 | Tencent (ADR) | TCEHY | $42.94 | -1.2% | -4.6% | -43.9% | Dec 16 |
 | Sea Ltd | SE | $71.19 | -2.8% | +1.2% | -44.2% | Dec 16 |
-| CD Projekt | CDR.WA | zł 293.20 | -2.9% | +5.4% | +21.7% | Dec 16 |
+| CD Projekt | CDR.WA | zł 295.50 | +0.8% | +6.2% | +22.6% | Dec 17 |
 | Capcom | 9697.T | ¥4,403 | +0.8% | +0.4% | +20.6% | Dec 17 |
 | Hasbro | HAS | $117.90 | +1.5% | +5.2% | +43.8% | Dec 16 |
 | Mattel | MAT | $14.12 | +1.1% | -0.4% | -28.8% | Dec 16 |
