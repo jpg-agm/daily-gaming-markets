@@ -1,115 +1,115 @@
 {
- "generated_at": "2026-12-31 19:48 UTC",
+ "generated_at": "2027-01-01 17:21 UTC",
  "rows": [
   {
    "name": "S&P 500",
    "ticker": "^GSPC",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 7331.43994140625,
-   "day": -0.8380442253347886,
-   "mtd": -0.1809465984160208,
-   "ytd": 7.098677107680218
+   "close": 7265.61,
+   "day": -0.8979128511229839,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Dow Jones",
    "ticker": "^DJI",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 49962.51171875,
-   "day": -0.9779416927871987,
-   "mtd": -1.6945209296069685,
-   "ytd": 3.951503722061789
+   "close": 49520.78,
+   "day": -0.8841263250266684,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Roblox",
    "ticker": "RBLX",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 79.05000305175781,
-   "day": 0.08862964275637708,
-   "mtd": 39.44259122721889,
-   "ytd": -2.443534193961938
+   "close": 78.7,
+   "day": -0.4427615917087846,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Sony Group (ADR)",
    "ticker": "SONY",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 26.389999389648438,
-   "day": -0.03787965540278382,
-   "mtd": -5.106077323133196,
-   "ytd": 3.085933579714095
+   "close": 26.29,
+   "day": -0.378929109364301,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Unity",
    "ticker": "U",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 53.20000076293945,
-   "day": -0.6721445129220682,
-   "mtd": 3.6632912690855557,
-   "ytd": 20.443746815327877
+   "close": 52.75,
+   "day": -0.8458660836203169,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Take-Two",
    "ticker": "TTWO",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 205.77999877929688,
-   "day": -1.4558032938873922,
-   "mtd": -13.395901582127268,
-   "ytd": -19.62660635065523
+   "close": 204.85,
+   "day": -0.45193837341515053,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Nintendo (ADR)",
    "ticker": "NTDOY",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 14.789999961853027,
-   "day": 0.8179951256646278,
-   "mtd": 5.642856870378776,
-   "ytd": -12.277583473084885
+   "close": 14.73,
+   "day": -0.40567925630683455,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Playtika",
    "ticker": "PLTK",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 1.9800000190734863,
-   "day": 2.5906773515252945,
-   "mtd": -14.285711336814034,
-   "ytd": -49.87341784376533
+   "close": 1.9,
+   "day": -4.0404049647899125,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "NetEase (ADR)",
    "ticker": "NTES",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 110.41000366210938,
-   "day": 0.29067793156842825,
-   "mtd": 4.545027008822244,
-   "ytd": -19.771829981470358
+   "close": 110.09,
+   "day": -0.2898321270676574,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Tencent (ADR)",
    "ticker": "TCEHY",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 44.5099983215332,
-   "day": 1.2741696220082144,
-   "mtd": -1.1108642938135738,
-   "ytd": -41.855001244822134
+   "close": 44.55,
+   "day": 0.08987121989496583,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Sea Ltd",
    "ticker": "SE",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 72.48999786376953,
-   "day": -2.067007361098272,
-   "mtd": 3.056584642897886,
-   "ytd": -43.17629690586995
+   "close": 74.67,
+   "day": 3.0073143888448506,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "CD Projekt",
@@ -118,8 +118,8 @@
    "currency": "PLN",
    "close": 304.8,
    "day": -0.7812539425987364,
-   "mtd": 9.561461763406953,
-   "ytd": 26.47302904564315
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Capcom",
@@ -128,28 +128,28 @@
    "currency": "JPY",
    "close": 4708.0,
    "day": 2.392344497607657,
-   "mtd": 7.34154126766986,
-   "ytd": 28.950972336346204
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Hasbro",
    "ticker": "HAS",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 103.9000015258789,
-   "day": -2.322084381804246,
-   "mtd": -7.281809932619499,
-   "ytd": 26.70731893399867
+   "close": 105.58,
+   "day": 1.6169378724240513,
+   "mtd": null,
+   "ytd": null
   },
   {
    "name": "Mattel",
    "ticker": "MAT",
-   "close_date": "2026-12-30",
+   "close_date": "2026-12-31",
    "currency": "USD",
-   "close": 13.720000267028809,
-   "day": -1.5075379292629698,
-   "mtd": -3.244005840952413,
-   "ytd": -30.84677337948912
+   "close": 13.98,
+   "day": 1.8950417486216065,
+   "mtd": null,
+   "ytd": null
   }
  ]
 }
